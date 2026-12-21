@@ -1,2 +1,2 @@
 - [taste-engineering](https://github.com/frde4c/taste-engineering): a method and skills for handing work to Claude Code and Codex. Listed in [awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills).
-- [the-only-skill](https://github.com/frde4c/the-only-skill): a one-line joke skill
+- 
