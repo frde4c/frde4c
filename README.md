@@ -1,1 +1,1 @@
-- [taste-engineering](https://github.com/frde4c/taste-engineering): a method and skills for handing work to Claude Code and Codex. Listed in [awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills).
+- [taste-engineering](https://github.com/frde4c/taste-engineering): an essay on why taste can't be delegated. Listed in [awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills).
